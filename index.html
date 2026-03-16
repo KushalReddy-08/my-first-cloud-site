@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IPL 2026 - Official Page</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #ff6b35, #f7931e);
+            color: #fff;
+            min-height: 100vh;
+        }
+        header {
+            text-align: center;
+            padding: 2rem;
+            background: rgba(0,0,0,0.3);
+        }
+        h1 {
+            font-size: 3rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+        .subtitle {
+            font-size: 1.2rem;
+            margin-top: 0.5rem;
+        }
+        .teams {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1rem;
+            padding: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .team-card {
+            background: rgba(255,255,255,0.1);
+            border-radius: 15px;
+            padding: 1.5rem;
+            text-align: center;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255,255,255,0.2);
+            transition: transform 0.3s;
+        }
+        .team-card:hover {
+            transform: scale(1.05);
+        }
+        .team-name {
+            font-size: 1.5rem;
+            font-weight: bold;
+            margin-bottom: 1rem;
+        }
+        .schedule {
+            background: rgba(0,0,0,0.4);
+            margin-top: 2rem;
+            padding: 1rem;
+            border-radius: 10px;
+        }
+        .match {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 0.5rem;
+            padding: 0.5rem;
+            border-bottom: 1px solid rgba(255,255,255,0.3);
+        }
+        .match:last-child {
+            border-bottom: none;
+        }
+        footer {
+            text-align: center;
+            padding: 1rem;
+            background: rgba(0,0,0,0.3);
+            margin-top: 2rem;
+        }
+        @media (max-width: 768px) {
+            h1 { font-size: 2rem; }
+            .match { flex-direction: column; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🏏 IPL 2026</h1>
+        <p class="subtitle">Indian Premier League - March 28 to May 31</p>
+    </header>
+
+    <section class="teams">
+        <div class="team-card">
+            <div class="team-name">Royal Challengers Bengaluru (RCB)</div>
+            <div class="schedule">
+                <div class="match">
+                    <span>Mar 28</span>
+                    <span>vs SRH - Bengaluru (Eve)</span>
+                </div>
+                <div class="match">
+                    <span>Apr 5</span>
+                    <span>vs CSK - Bengaluru (Eve)</span>
+                </div>
+            </div>
+        </div>
+        <div class="team-card">
+            <div class="team-name">Mumbai Indians (MI)</div>
+            <div class="schedule">
+                <div class="match">
+                    <span>Mar 29</span>
+                    <span>vs KKR - Mumbai (Eve)</span>
+                </div>
+                <div class="match">
+                    <span>Apr 12</span>
+                    <span>vs RCB - Mumbai (Eve)</span>
+                </div>
+            </div>
+        </div>
+        <div class="team-card">
+            <div class="team-name">Chennai Super Kings (CSK)</div>
+            <div class="schedule">
+                <div class="match">
+                    <span>Mar 30</span>
+                    <span>vs RR - Guwahati (Eve)</span>
+                </div>
+                <div class="match">
+                    <span>Apr 5</span>
+                    <span>vs RCB - Bengaluru (Eve)</span>
+                </div>
+            </div>
+        </div>
+        <div class="team-card">
+            <div class="team-name">Kolkata Knight Riders (KKR)</div>
+            <div class="schedule">
+                <div class="match">
+                    <span>Mar 29</span>
+                    <span>vs MI - Mumbai (Eve)</span>
+                </div>
+                <div class="match">
+                    <span>Apr 6</span>
+                    <span>vs PBKS - Kolkata (Eve)</span>
+                </div>
+            </div>
+        </div>
+        <div class="team-card">
+            <div class="team-name">Rajasthan Royals (RR)</div>
+            <div class="schedule">
+                <div class="match">
+                    <span>Mar 30</span>
+                    <span>vs CSK - Guwahati (Eve)</span>
+                </div>
+                <div class="match">
+                    <span>Apr 10</span>
+                    <span>vs RCB - Guwahati (Eve)</span>
+                </div>
+            </div>
+        </div>
+        <div class="team-card">
+            <div class="team-name">Punjab Kings (PBKS)</div>
+            <div class="schedule">
+                <div class="match">
+                    <span>Mar 31</span>
+                    <span>vs GT - Mullanpur (Eve)</span>
+                </div>
+                <div class="match">
+                    <span>Apr 11</span>
+                    <span>vs SRH - Mullanpur (Aft)</span>
+                </div>
+            </div>
+        </div>
+        <div class="team-card">
+            <div class="team-name">Delhi Capitals (DC)</div>
+            <div class="schedule">
+                <div class="match">
+                    <span>Apr 1</span>
+                    <span>vs LSG - Lucknow (Eve)</span>
+                </div>
+                <div class="match">
+                    <span>Apr 11</span>
+                    <span>vs CSK - Chennai (Eve)</span>
+                </div>
+            </div>
+        </div>
+        <div class="team-card">
+            <div class="team-name">Lucknow Super Giants (LSG)</div>
+            <div class="schedule">
+                <div class="match">
+                    <span>Apr 1</span>
+                    <span>vs DC - Lucknow (Eve)</span>
+                </div>
+                <div class="match">
+                    <span>Apr 9</span>
+                    <span>vs KKR - Kolkata (Eve)</span>
+                </div>
+            </div>
+        </div>
+        <div class="team-card">
+            <div class="team-name">Gujarat Titans (GT)</div>
+            <div class="schedule">
+                <div class="match">
+                    <span>Mar 31</span>
+                    <span>vs PBKS - Mullanpur (Eve)</span>
+                </div>
+                <div class="match">
+                    <span>Apr 12</span>
+                    <span>vs LSG - Lucknow (Aft)</span>
+                </div>
+            </div>
+        </div>
+        <div class="team-card">
+            <div class="team-name">Sunrisers Hyderabad (SRH)</div>
+            <div class="schedule">
+                <div class="match">
+                    <span>Mar 28</span>
+                    <span>vs RCB - Bengaluru (Eve)</span>
+                </div>
+                <div class="match">
+                    <span>Apr 11</span>
+                    <span>vs PBKS - Mullanpur (Aft)</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 IPL. Data from official sources. [web:21][web:24]</p>
+    </footer>
+</body>
+</html>
